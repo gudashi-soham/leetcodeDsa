@@ -53,6 +53,7 @@ This repository contains my solutions to problems I solve on LeetCode, written m
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0050-powx-n) |
+| [0202-happy-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0202-happy-number) |
 | [0728-self-dividing-numbers](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/gudashi-soham/leetcodeDsa/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -83,6 +84,7 @@ This repository contains my solutions to problems I solve on LeetCode, written m
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0202-happy-number) |
 | [0771-jewels-and-stones](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/gudashi-soham/leetcodeDsa/tree/master/1512-number-of-good-pairs) |
@@ -114,6 +116,7 @@ This repository contains my solutions to problems I solve on LeetCode, written m
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0202-happy-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/gudashi-soham/leetcodeDsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2367-number-of-arithmetic-triplets](https://github.com/gudashi-soham/leetcodeDsa/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/2396-strictly-palindromic-number) |
@@ -171,4 +174,8 @@ This repository contains my solutions to problems I solve on LeetCode, written m
 | [1729-find-followers-count](https://github.com/gudashi-soham/leetcodeDsa/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/gudashi-soham/leetcodeDsa/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/gudashi-soham/leetcodeDsa/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/gudashi-soham/leetcodeDsa/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
